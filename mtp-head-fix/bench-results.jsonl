@@ -1,0 +1,6 @@
+{"ok": true, "ttft": 0.576, "t_per_s": 24000000.0, "total": 0.577, "n_tokens": 24, "content_chars": 5, "tag": "E", "i": 0, "prompt": "Say the word 'ready' and nothing else.", "ts": "2026-12-06T16:08:22Z"}
+{"ok": true, "ttft": 1.32, "t_per_s": 1461.19, "total": 1.363, "n_tokens": 62, "content_chars": 3, "tag": "E", "i": 1, "prompt": "What is 17 * 24? Answer with just the number.", "ts": "2026-12-06T16:08:23Z"}
+{"ok": true, "ttft": 1.387, "t_per_s": 327.32, "total": 1.652, "n_tokens": 73, "content_chars": 87, "tag": "E", "i": 2, "prompt": "Write a one-sentence definition of a prime number.", "ts": "2026-12-06T16:08:25Z"}
+{"ok": true, "ttft": 1.391, "t_per_s": 111.43, "total": 2.475, "n_tokens": 116, "content_chars": 333, "tag": "E", "i": 3, "prompt": "Explain in two sentences why the sky is blue.", "ts": "2026-12-06T16:08:27Z"}
+{"ok": true, "ttft": 2.163, "t_per_s": 114.06, "total": 4.408, "n_tokens": 256, "content_chars": 546, "tag": "E", "i": 4, "prompt": "Write a short Python function that returns the nth Fibonacci number, with a docstring.", "ts": "2026-12-06T16:08:31Z"}
+{"ok": true, "ttft": 1.77, "t_per_s": 70.25, "total": 4.916, "n_tokens": 221, "content_chars": 767, "tag": "E", "i": 5, "prompt": "In three sentences, compare the trade-offs of mmap vs read() for loading a large file.", "ts": "2026-12-06T16:08:36Z"}
